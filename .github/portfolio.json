@@ -1,0 +1,11 @@
+{
+  "deploy": {
+    "domain": "saftapologetics.com",
+    "aliases": [
+      "www.saftapologetics.com"
+    ],
+    "install": "npm install --no-audit --no-fund",
+    "build": "npm run generate",
+    "assets": "dist"
+  }
+}
