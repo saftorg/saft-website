@@ -4,6 +4,9 @@ on:
   push:
   pull_request:
     types: [opened, synchronize, reopened, closed]
+  repository_dispatch:
+    types: [sanity]
+  workflow_dispatch:
 
 permissions:
   contents: read
